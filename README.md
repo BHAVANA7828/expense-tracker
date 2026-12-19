@@ -188,8 +188,8 @@ Base URL: `http://localhost:5000`
 
 
 ### Screenshots of Results
-<img width="1920" height="1080" alt="Screenshot 2026-12-18 214237" src="https://github.com/user-attachments/assets/35ff3937-d407-4490-8deb-82534c336199" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-18 214447" src="https://github.com/user-attachments/assets/11f1fdb8-96d6-4f83-849b-0ab9e5e2bc45" />
+<img width="1886" height="955" alt="Screenshot 2026-12-18 214237" src="https://github.com/user-attachments/assets/ded905d2-edf8-43ad-80f0-6b8b8eb6f6dd" />
+<img width="1891" height="963" alt="Screenshot 2026-12-18 214447" src="https://github.com/user-attachments/assets/a94eccc9-0b57-4fe2-97c3-3a381a900ca6" />
 
 
 ## Future Enhancements
