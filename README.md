@@ -198,6 +198,11 @@ Base URL: `http://localhost:5000`
 4. Open the frontend URL printed in your terminal (typically `http://localhost:3000`), which communicates with the API at `http://localhost:5000`.
 
 
+### Screenshots of Results
+<img width="1920" height="1080" alt="Screenshot 2026-12-18 214237" src="https://github.com/user-attachments/assets/35ff3937-d407-4490-8deb-82534c336199" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-18 214447" src="https://github.com/user-attachments/assets/11f1fdb8-96d6-4f83-849b-0ab9e5e2bc45" />
+
+
 ## Future Enhancements
 
 - User registration, login, and JWT-based session protection
