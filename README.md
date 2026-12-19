@@ -64,17 +64,6 @@ expense-tracker/
 │   └── transaction-list.png
 └── README.md
 
----
-
-## Screenshots
-
-Place UI captures inside the `screenshots/` directory and update the filenames below if yours differ.
-
-| Dashboard / Summary | Add Transaction | Transaction History |
-| :---: | :---: | :---: |
-| ![Dashboard](./screenshots/dashboard.png) | ![Add Transaction](./screenshots/add-transaction.png) | ![Transaction History](./screenshots/transaction-list.png) |
-
----
 
 ## Installation and Setup Instructions
 
