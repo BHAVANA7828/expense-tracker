@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #0f766e;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #64748b;
+}
+
+.form-section,
+.table-section,
+.total-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.expense-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.expense-form input,
+.expense-form select {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-btn {
+  background: #0f766e;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #115e59;
+}
+
+.cancel-btn {
+  background: #64748b;
+  color: white;
+}
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filter-section select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+.total-section {
+  background: #0f766e;
+  color: white;
+  text-align: center;
+}
+
+.total-section h2 {
+  color: white;
+}
+
+.total-section h1 {
+  font-size: 35px;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-table th,
+.expense-table td {
+  border: 1px solid #cbd5e1;
+  padding: 13px;
+  text-align: left;
+}
+
+.expense-table th {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.expense-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.error-banner {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  padding: 15px;
+}
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 12px;
+  }
+
+  .expense-form {
+    flex-direction: column;
+  }
+
+  .expense-form input,
+  .expense-form select {
+    width: 100%;
+  }
+
+  .filter-section {
+    flex-wrap: wrap;
+  }
+
+}
